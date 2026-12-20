@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     "iRacing software",
     "iRacing Windows app",
   ],
-  authors: [{ name: "Ethan Palosh", url: "https://github.com/epalosh" }],
+  authors: [{ name: "Ethan Palosh", url: "https://www.ethanpalosh.com" }],
   creator: "Ethan Palosh",
   publisher: "OpenFOV",
   category: "Software",
@@ -144,7 +144,11 @@ const buildJsonLd = (version: string) => ({
       author: {
         "@type": "Person",
         name: "Ethan Palosh",
-        url: "https://github.com/epalosh",
+        url: "https://www.ethanpalosh.com",
+        sameAs: [
+          "https://github.com/epalosh",
+          "https://www.linkedin.com/in/ethanpalosh",
+        ],
       },
       downloadUrl: "https://github.com/epalosh/openfov/releases/latest",
       installUrl: "https://github.com/epalosh/openfov/releases/latest",
